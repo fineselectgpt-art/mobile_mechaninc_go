@@ -68,4 +68,4 @@ The migration targets the existing `public.repair_requests` table and can initia
 
 ## Automatic checks
 
-GitHub runs `.github/workflows/ci.yml` on every pull request and on `main`. It checks formatting, runs the tests against PostgreSQL 16, scans for known vulnerabilities, and starts the Docker stack to submit a request, restart it, and try the live-server setup, including HTTPS, backup and restore.
+GitHub runs `.github/workflows/ci.yml` on every pull request and on `main`. It checks formatting and that `public/request.js` uses only ES2016 syntax, runs the tests against PostgreSQL 16, scans for known vulnerabilities, and starts the Docker stack to submit a request, restart it, and try the live-server setup, including HTTPS, backup and restore.

@@ -37,6 +37,10 @@ jobs:
         run: test -z "$(gofmt -l .)" || { gofmt -d .; exit 1; }
       - name: Static checks
         run: go vet ./...
+      # Older browsers cannot run a script that uses newer syntax. This checks
+      # syntax only, not newer built-in functions.
+      - name: Check JavaScript stays ES2016
+        run: npx --yes acorn@8 --ecma2016 --silent public/request.js
       - name: Create the restricted web role
         env:
           PGPASSWORD: ci-only

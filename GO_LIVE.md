@@ -78,7 +78,7 @@ The database and the app are never open to the internet.
 On the server:
 
 ```sh
-git clone https://github.com/marvthetech/mobile_mechaninc_go.git /opt/repair
+git clone https://github.com/fineselectgpt-art/mobile_mechaninc_go.git /opt/repair
 cd /opt/repair
 ```
 
